@@ -73,7 +73,7 @@ const snow = (page) => page.evaluate(() => ['::before', '::after'].map((p) => {
 }
 
 // ---------- a computer's window: the trick, your own line and your hand are all in view at the start, with no scrolling ----------
-for (const [w, h, n] of [[1440, 900, 4], [1440, 900, 5], [1280, 800, 4], [1280, 800, 2]]) {
+for (const [w, h, n] of [[1440, 900, 4], [1440, 900, 5], [1280, 800, 4], [1280, 800, 2], [1100, 800, 4], [1100, 800, 5]]) {
   const page = await newPage(w, h);
   await setup(page, { players: n, q: 'seed=7', delay: 0 });
   await page.waitForSelector('.hand .card.is-legal');

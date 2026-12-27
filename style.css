@@ -375,7 +375,7 @@ body[data-busy='1'] .area-centre { cursor: pointer; }
   .side { position: sticky; top: 8px; }
 }
 /* On a computer the table is kept low, so that the trick, your own line and your hand fit in one window: the seats above and
-   below the trick lie flat (two rows, or one where there is room). In a shorter window the hand stays in view at the bottom. */
+   below the trick lie flat (in one row, or two where they share a row). In a shorter window the hand stays in view at the bottom. */
 @media (min-width: 1000px) {
   .table[data-n='2'] { grid-template-areas: 'r1 r1 r1' '. centre .' 'me me me'; }
   .table[data-n='3'] { grid-template-areas: 'r1 centre r2' 'me me me'; }
@@ -384,14 +384,25 @@ body[data-busy='1'] .area-centre { cursor: pointer; }
   .area-me, .table[data-n='2'] .area-r1, .table[data-n='4'] .area-r2, .table[data-n='5'] .area-r2, .table[data-n='5'] .area-r3 {
     display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; gap: 4px 14px;
   }
+  .area-me, .table[data-n='2'] .area-r1, .table[data-n='4'] .area-r2 { grid-template-columns: minmax(0, 1fr) clamp(196px, 19.5vw, 250px) calc(3 * var(--lw) * var(--long) + 12px) 112px; }
   .trick__meta { min-height: 24px; }
   .table[data-n='5'] .stat__label { letter-spacing: 0; }
 }
 @media (min-width: 1000px) and (min-height: 680px) {
   .handbox { position: sticky; bottom: 0; z-index: 5; }
 }
-@media (min-width: 1200px) {
-  .area-me, .table[data-n='2'] .area-r1, .table[data-n='4'] .area-r2 { grid-template-columns: minmax(0, 1fr) 250px calc(3 * var(--lw) * var(--long) + 12px) 118px; }
+/* A short window: no room is kept for things that are not there, and five players' three-line prompts still fit. */
+@media (min-width: 1000px) and (min-height: 680px) and (max-height: 860px) {
+  .note { min-height: 0; }
+  .handbox { padding-bottom: 6px; }
+  .legend { margin: 5px 0 0; }
+  .table[data-n='5'] { padding: 10px; gap: 8px; }
+  .table[data-n='5'] .trick__title { margin: 2px 0; }
+  .table[data-n='5'] .trick__msg { margin-top: 2px; }
+  .table[data-n='5'] .seat { padding-top: 6px; padding-bottom: 6px; }
+}
+@media (min-width: 1000px) and (max-width: 1279px) {
+  .stat__label { letter-spacing: 0; }
 }
 @media (min-width: 1100px) {
   .landing .hero { grid-column: 1 / -1; display: grid; grid-template-columns: 1.7fr 1fr; column-gap: 28px; align-items: center; }
@@ -405,8 +416,11 @@ body[data-busy='1'] .area-centre { cursor: pointer; }
   .table[data-n='5'] { --lw: 35px; --tw: 64px; }
 }
 /* Five players on a tablet or a small laptop: the side seats are narrow, so trump and regift stack and the trump is never cut off. */
-@media (min-width: 700px) and (max-width: 1279px) {
+@media (min-width: 700px) and (max-width: 999px) {
   .table[data-n='5'] .seat__stats { grid-template-columns: 1fr; }
+}
+@media (min-width: 1000px) and (max-width: 1279px) {
+  .table[data-n='5'] .area-r1 .seat__stats, .table[data-n='5'] .area-r4 .seat__stats { grid-template-columns: 1fr; }
 }
 @media (max-width: 380px) {
   :root { --gutter: 12px; }
