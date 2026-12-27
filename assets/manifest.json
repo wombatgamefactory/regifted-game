@@ -1,0 +1,776 @@
+{
+ "version": 1,
+ "total_bytes": 2274104,
+ "assets": [
+  {
+   "id": "card-red-1",
+   "file": "cards/card-red-1.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 27466,
+   "status": "real",
+   "what": "Socks 1 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-2",
+   "file": "cards/card-red-2.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28238,
+   "status": "real",
+   "what": "Socks 2 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-3",
+   "file": "cards/card-red-3.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28236,
+   "status": "real",
+   "what": "Socks 3 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-4",
+   "file": "cards/card-red-4.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 27912,
+   "status": "real",
+   "what": "Socks 4 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-5",
+   "file": "cards/card-red-5.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28356,
+   "status": "real",
+   "what": "Socks 5 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-6",
+   "file": "cards/card-red-6.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28470,
+   "status": "real",
+   "what": "Socks 6 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-7",
+   "file": "cards/card-red-7.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 27812,
+   "status": "real",
+   "what": "Socks 7 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-8",
+   "file": "cards/card-red-8.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28432,
+   "status": "real",
+   "what": "Socks 8 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-9",
+   "file": "cards/card-red-9.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28418,
+   "status": "real",
+   "what": "Socks 9 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-10",
+   "file": "cards/card-red-10.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28478,
+   "status": "real",
+   "what": "Socks 10 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-11",
+   "file": "cards/card-red-11.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 27736,
+   "status": "real",
+   "what": "Socks 11 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-red-12",
+   "file": "cards/card-red-12.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 28726,
+   "status": "real",
+   "what": "Socks 12 (red present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-1",
+   "file": "cards/card-green-1.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26242,
+   "status": "real",
+   "what": "Jumper 1 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-2",
+   "file": "cards/card-green-2.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26590,
+   "status": "real",
+   "what": "Jumper 2 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-3",
+   "file": "cards/card-green-3.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26728,
+   "status": "real",
+   "what": "Jumper 3 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-4",
+   "file": "cards/card-green-4.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26306,
+   "status": "real",
+   "what": "Jumper 4 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-5",
+   "file": "cards/card-green-5.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26568,
+   "status": "real",
+   "what": "Jumper 5 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-6",
+   "file": "cards/card-green-6.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26782,
+   "status": "real",
+   "what": "Jumper 6 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-7",
+   "file": "cards/card-green-7.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26148,
+   "status": "real",
+   "what": "Jumper 7 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-8",
+   "file": "cards/card-green-8.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26752,
+   "status": "real",
+   "what": "Jumper 8 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-9",
+   "file": "cards/card-green-9.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26966,
+   "status": "real",
+   "what": "Jumper 9 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-10",
+   "file": "cards/card-green-10.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 27164,
+   "status": "real",
+   "what": "Jumper 10 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-11",
+   "file": "cards/card-green-11.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26240,
+   "status": "real",
+   "what": "Jumper 11 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-green-12",
+   "file": "cards/card-green-12.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 27236,
+   "status": "real",
+   "what": "Jumper 12 (green present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-1",
+   "file": "cards/card-purple-1.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 21394,
+   "status": "real",
+   "what": "Tie 1 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-2",
+   "file": "cards/card-purple-2.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22572,
+   "status": "real",
+   "what": "Tie 2 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-3",
+   "file": "cards/card-purple-3.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22462,
+   "status": "real",
+   "what": "Tie 3 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-4",
+   "file": "cards/card-purple-4.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 21980,
+   "status": "real",
+   "what": "Tie 4 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-5",
+   "file": "cards/card-purple-5.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22738,
+   "status": "real",
+   "what": "Tie 5 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-6",
+   "file": "cards/card-purple-6.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22686,
+   "status": "real",
+   "what": "Tie 6 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-7",
+   "file": "cards/card-purple-7.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 21926,
+   "status": "real",
+   "what": "Tie 7 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-8",
+   "file": "cards/card-purple-8.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22940,
+   "status": "real",
+   "what": "Tie 8 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-9",
+   "file": "cards/card-purple-9.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 23026,
+   "status": "real",
+   "what": "Tie 9 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-10",
+   "file": "cards/card-purple-10.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22728,
+   "status": "real",
+   "what": "Tie 10 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-11",
+   "file": "cards/card-purple-11.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 22188,
+   "status": "real",
+   "what": "Tie 11 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-purple-12",
+   "file": "cards/card-purple-12.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 23076,
+   "status": "real",
+   "what": "Tie 12 (purple present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-1",
+   "file": "cards/card-blue-1.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 25518,
+   "status": "real",
+   "what": "Snow Globe 1 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-2",
+   "file": "cards/card-blue-2.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26600,
+   "status": "real",
+   "what": "Snow Globe 2 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-3",
+   "file": "cards/card-blue-3.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26714,
+   "status": "real",
+   "what": "Snow Globe 3 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-4",
+   "file": "cards/card-blue-4.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26038,
+   "status": "real",
+   "what": "Snow Globe 4 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-5",
+   "file": "cards/card-blue-5.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26416,
+   "status": "real",
+   "what": "Snow Globe 5 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-6",
+   "file": "cards/card-blue-6.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26800,
+   "status": "real",
+   "what": "Snow Globe 6 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-7",
+   "file": "cards/card-blue-7.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 25968,
+   "status": "real",
+   "what": "Snow Globe 7 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-8",
+   "file": "cards/card-blue-8.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26480,
+   "status": "real",
+   "what": "Snow Globe 8 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-9",
+   "file": "cards/card-blue-9.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26770,
+   "status": "real",
+   "what": "Snow Globe 9 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-10",
+   "file": "cards/card-blue-10.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26748,
+   "status": "real",
+   "what": "Snow Globe 10 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-11",
+   "file": "cards/card-blue-11.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 25920,
+   "status": "real",
+   "what": "Snow Globe 11 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-blue-12",
+   "file": "cards/card-blue-12.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 26750,
+   "status": "real",
+   "what": "Snow Globe 12 (blue present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-1",
+   "file": "cards/card-gold-1.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 29432,
+   "status": "real",
+   "what": "Fruitcake 1 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-2",
+   "file": "cards/card-gold-2.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30400,
+   "status": "real",
+   "what": "Fruitcake 2 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-3",
+   "file": "cards/card-gold-3.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30608,
+   "status": "real",
+   "what": "Fruitcake 3 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-4",
+   "file": "cards/card-gold-4.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30276,
+   "status": "real",
+   "what": "Fruitcake 4 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-5",
+   "file": "cards/card-gold-5.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30680,
+   "status": "real",
+   "what": "Fruitcake 5 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-6",
+   "file": "cards/card-gold-6.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30746,
+   "status": "real",
+   "what": "Fruitcake 6 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-7",
+   "file": "cards/card-gold-7.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30192,
+   "status": "real",
+   "what": "Fruitcake 7 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-8",
+   "file": "cards/card-gold-8.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30684,
+   "status": "real",
+   "what": "Fruitcake 8 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-9",
+   "file": "cards/card-gold-9.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30762,
+   "status": "real",
+   "what": "Fruitcake 9 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-10",
+   "file": "cards/card-gold-10.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30990,
+   "status": "real",
+   "what": "Fruitcake 10 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-11",
+   "file": "cards/card-gold-11.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 29982,
+   "status": "real",
+   "what": "Fruitcake 11 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-gold-12",
+   "file": "cards/card-gold-12.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 30836,
+   "status": "real",
+   "what": "Fruitcake 12 (gold present card)",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "card-back",
+   "file": "card-back.webp",
+   "width": 280,
+   "height": 400,
+   "bytes": 32376,
+   "status": "real",
+   "what": "Card back: a wrapped red present in a holly-green frame",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "glyph-red",
+   "file": "glyph-red.webp",
+   "width": 160,
+   "height": 160,
+   "bytes": 6302,
+   "status": "real",
+   "what": "Socks icon: cream silhouette on a red disc (colour-blind marker, trump indicator)",
+   "source": "AI-Art/regifted-suit-glyph-red.png"
+  },
+  {
+   "id": "glyph-gold",
+   "file": "glyph-gold.webp",
+   "width": 160,
+   "height": 160,
+   "bytes": 6920,
+   "status": "real",
+   "what": "Fruitcake icon: iced fruitcake with holly on a gold disc (colour-blind marker, trump indicator)",
+   "source": "drawn in code"
+  },
+  {
+   "id": "glyph-green",
+   "file": "glyph-green.webp",
+   "width": 160,
+   "height": 160,
+   "bytes": 6492,
+   "status": "real",
+   "what": "Jumper icon: cream silhouette on a green disc (colour-blind marker, trump indicator)",
+   "source": "AI-Art/regifted-suit-glyph-green.png"
+  },
+  {
+   "id": "glyph-blue",
+   "file": "glyph-blue.webp",
+   "width": 160,
+   "height": 160,
+   "bytes": 6576,
+   "status": "real",
+   "what": "Snow Globe icon: cream silhouette on a blue disc (colour-blind marker, trump indicator)",
+   "source": "AI-Art/regifted-suit-glyph-blue.png"
+  },
+  {
+   "id": "glyph-purple",
+   "file": "glyph-purple.webp",
+   "width": 160,
+   "height": 160,
+   "bytes": 5760,
+   "status": "real",
+   "what": "Tie icon: cream silhouette on a purple disc (colour-blind marker, trump indicator)",
+   "source": "AI-Art/regifted-suit-glyph-purple.png"
+  },
+  {
+   "id": "avatar-red",
+   "file": "avatar-red.webp",
+   "width": 256,
+   "height": 256,
+   "bytes": 19918,
+   "status": "real",
+   "what": "Seat picture: Socks",
+   "source": "AI-Art/regifted-red-colour-v1.png"
+  },
+  {
+   "id": "avatar-gold",
+   "file": "avatar-gold.webp",
+   "width": 256,
+   "height": 256,
+   "bytes": 24304,
+   "status": "real",
+   "what": "Seat picture: Fruitcake",
+   "source": "AI-Art/regifted-gold-colour-v1.png"
+  },
+  {
+   "id": "avatar-green",
+   "file": "avatar-green.webp",
+   "width": 256,
+   "height": 256,
+   "bytes": 17288,
+   "status": "real",
+   "what": "Seat picture: Jumper",
+   "source": "AI-Art/regifted-green-colour-v1.png"
+  },
+  {
+   "id": "avatar-blue",
+   "file": "avatar-blue.webp",
+   "width": 256,
+   "height": 256,
+   "bytes": 20650,
+   "status": "real",
+   "what": "Seat picture: Snow Globe",
+   "source": "AI-Art/regifted-blue-colour-v1.png"
+  },
+  {
+   "id": "avatar-purple",
+   "file": "avatar-purple.webp",
+   "width": 256,
+   "height": 256,
+   "bytes": 14060,
+   "status": "real",
+   "what": "Seat picture: Tie",
+   "source": "AI-Art/regifted-purple-colour-v1.png"
+  },
+  {
+   "id": "score-pile",
+   "file": "score-pile.webp",
+   "width": 192,
+   "height": 192,
+   "bytes": 15244,
+   "status": "real",
+   "what": "Regifted pile icon: three face-down present cards on a transparent ground",
+   "source": "TTS/Regifted-Cards-TTS-1.png"
+  },
+  {
+   "id": "table-texture",
+   "file": "table-texture.webp",
+   "width": 512,
+   "height": 512,
+   "bytes": 2952,
+   "status": "real",
+   "what": "Quiet holly-green wrapping-paper pattern for the table (seamless 512 px tile)",
+   "source": "AI-Art/regifted-suit-glyph-*.png"
+  },
+  {
+   "id": "hero-wide",
+   "file": "hero-wide.webp",
+   "width": 1600,
+   "height": 679,
+   "bytes": 158858,
+   "status": "real",
+   "what": "Wide landing hero: REGIFTED title, the five unwanted presents under the tree and a robin, framed in holly green",
+   "source": "AI-Art/regifted-box-cover-v3.png"
+  },
+  {
+   "id": "key-art-main",
+   "file": "key-art-main.webp",
+   "width": 1000,
+   "height": 747,
+   "bytes": 136672,
+   "status": "real",
+   "what": "Box cover (4:3) with the title and the five unwanted presents",
+   "source": "AI-Art/regifted-box-cover-v3.png"
+  },
+  {
+   "id": "og-image",
+   "file": "og-image.jpg",
+   "width": 1200,
+   "height": 630,
+   "bytes": 181861,
+   "status": "real",
+   "what": "Link-preview picture: REGIFTED title, tag line and the five unwanted presents",
+   "source": "AI-Art/regifted-box-cover-v3.png"
+  },
+  {
+   "id": "favicon",
+   "file": "favicon.png",
+   "width": 64,
+   "height": 64,
+   "bytes": 7843,
+   "status": "real",
+   "what": "Favicon: a wrapped red present (64 px)",
+   "source": "AI-Art/regifted-sizzle-layer-parcels-v1.png"
+  }
+ ]
+}
