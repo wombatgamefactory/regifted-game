@@ -23,8 +23,8 @@ export { COLOUR_NAMES, cardName, listCardNames };
 export const GAME_NAME = 'Regifted';
 export const GAME_SLUG = 'regifted';
 export const PUBLISH_URL = 'https://www.wombatgamefactory.com/regifted-game/';
-export const RULEBOOK_URL = 'rules/regifted-rule-book-v4.pdf';
-export const FOOTER = 'Rule book v4';
+export const RULEBOOK_URL = 'rules/regifted-rule-book-v5.pdf';
+export const FOOTER = '© 2026 Dean Morris. All rights reserved. · Rule book v5';
 /** The tag line: the first line under the title art, and at the top of the final result. */
 export const TAGLINE = 'Every bad present is a future weapon.';
 export const SUB_LINE = 'A Christmas trick-taking game. Every trick you lose leaves you holding an unwanted present, and your oldest one is your own personal trump. Win a trick and you regift the lot for points.';

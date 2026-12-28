@@ -26,7 +26,7 @@ Each is numbered 1 to 12: 60 cards in all.
 - Every loser is given their card as an unwanted present, at the right-hand end of their line. A line holds three: a fourth sends the leftmost to **the charity shop**, and your trump changes. The winner regifts their whole line into their regifted pile (1 point a card, plus a **Christmas bonus** of 2 points for a full line of three) and leads next with an empty line.
 - A hand lasts until the cards run out. Presents you are still stuck with score nothing. Everybody deals once (twice each with two players), so a game is 3 to 5 hands. Highest total wins; if players are level, the one stuck with the fewest cards over the game wins.
 
-The printed rule book is in [`rules/`](rules/regifted-rule-book-v4.pdf), and the page has a short how-to-play.
+The printed rule book is in [`rules/`](rules/regifted-rule-book-v5.pdf), and the page has a short how-to-play.
 
 ## What is in the game
 
@@ -120,3 +120,7 @@ The engine never touches the page, so the same code runs in the browser, in the 
 Game design: Dean Morris, Wombat Game Factory.
 
 The typefaces are Alfa Slab One and Source Sans 3, under the SIL Open Font License (`assets/fonts/licence.txt`).
+
+## Copyright
+
+© 2026 Dean Morris. All rights reserved. See [LICENSE](LICENSE.md).
