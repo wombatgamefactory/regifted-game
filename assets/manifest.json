@@ -1,6 +1,6 @@
 {
  "version": 1,
- "total_bytes": 2274104,
+ "total_bytes": 2273599,
  "assets": [
   {
    "id": "card-red-1",
@@ -757,7 +757,7 @@
    "file": "og-image.jpg",
    "width": 1200,
    "height": 630,
-   "bytes": 181861,
+   "bytes": 181356,
    "status": "real",
    "what": "Link-preview picture: REGIFTED title, tag line and the five unwanted presents",
    "source": "AI-Art/regifted-box-cover-v3.png"

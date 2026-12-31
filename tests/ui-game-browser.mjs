@@ -49,7 +49,7 @@ const snow = (page) => page.evaluate(() => ['::before', '::after'].map((p) => {
   const page = await newPage();
   await page.goto(`${BASE}?seed=1`);
   await page.waitForSelector('#setup-form');
-  check('landing: the tag line is the hero hook, read before the sentence under it', (await page.textContent('.hero__hook')) === 'Every bad present is a future weapon.' && await page.evaluate(() => {
+  check('landing: the tag line is the hero hook, read before the sentence under it', (await page.textContent('.hero__hook')) === 'Bad presents make good trumps.' && await page.evaluate(() => {
     const hook = document.querySelector('.hero__hook');
     const sub = document.querySelector('.hero__sub');
     return !!(hook.compareDocumentPosition(sub) & Node.DOCUMENT_POSITION_FOLLOWING) && hook.getBoundingClientRect().top < sub.getBoundingClientRect().top;
